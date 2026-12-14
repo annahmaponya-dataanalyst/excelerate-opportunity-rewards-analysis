@@ -1,4 +1,7 @@
 # Opportunity Rewards & Microscholarship Distribution Analysis (Excelerate Internship)
+> **Internship Portfolio Authorization & Data Governance Note:**  
+> This analysis was completed using the official program dataset provided during the **Excelerate Data Visualization Trainee Early Remote Internship**, which explicitly encourages interns to *"analyze real opportunity data, build interactive dashboards, and build a portfolio that demonstrates your ability to transform data into actionable business decisions."* All internal QA/test rows (`644` records) and malformed entries (`3` rows) were audited and removed prior to analysis, leaving **5,086 verified, non-PII production opportunity records** approved for portfolio showcase.
+
 
 ## Project Overview
 Completed as part of the **Data Visualization Trainee Early Remote Internship**, this end-to-end project audits, cleans, and analyzes **5,733 real-world opportunity records** using **Python**, **SQL**, and **Tableau Public** to evaluate **rewards awarded**, **microscholarship distribution**, **category performance**, and **multi-year platform trends (2022-2026)**.
